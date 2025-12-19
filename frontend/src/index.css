@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.border-purple {
+  border: 1px solid #a541ff;
+  border-bottom: none;
+}
+
+.upload-area {
+  border: 2px dashed gray;
+  height: 200px;
+}
+
+.btn-purple {
+  background: linear-gradient(135deg, #a541ff 0%, #8f4cff 100%);
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  font-weight: 500;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(165, 65, 255, 0.2);
+}
+
+.btn-purple:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(165, 65, 255, 0.35);
+  color: white;
+}
+
+.btn-purple:active {
+  transform: translateY(0);
+}
+
+.dragging {
+  transform: scale(1.01);
+}
+
+.upload-container:hover:not(.has-file) {
+  transform: translateY(-2px);
+}
+
+.progress-container:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(23, 14, 119, 0.12) !important;
+}
+
+.rotate {
+  animation: rotate 1.5s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.2);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.image-preview-wrapper {
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.image-preview-wrapper:hover {
+  transform: scale(1.02);
+}
+
+.media-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(23, 14, 119, 0.1) !important;
+}
+
+.play-button {
+  transition: all 0.3s ease;
+}
+
+.media-card:hover .play-button {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px rgba(165, 65, 255, 0.5);
+}
+
+.rotate {
+  animation: rotate 1.5s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.modal-content {
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.rotate {
+  animation: rotate 1s linear infinite;
+}
+
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.expand-button {
+  transition: all 0.3s ease;
+}
+
+.expand-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(165, 65, 255, 0.4) !important;
+}
+
+@media (max-width: 768px) {
+  .position-fixed.bottom-0.start-50 {
+    width: 100%;
+    left: 0;
+    transform: none;
+    padding: 0 1rem;
+  }
+
+  .position-fixed.bottom-3.end-3 {
+    bottom: 80px;
+    right: 20px;
+  }
+}
